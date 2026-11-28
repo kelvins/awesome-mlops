@@ -338,6 +338,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Starwhale](https://github.com/star-whale/starwhale) - An MLOps/LLMOps platform for model building, evaluation, and fine-tuning.
 * [Trubrics](https://github.com/trubrics/trubrics-sdk) - Validate machine learning with data science and domain expert feedback.
 * [Veritensor](https://github.com/arsbr/Veritensor) - Scans models for malware, datasets for poisoning, and generates cryptographic provenance manifests.
+* [VidaiMock](https://github.com/vidaiUK/VidaiMock) - Mock server for LLM APIs and agents with realistic streaming and tool calls, for testing without live providers.
   
 ## Optimization Tools
 
