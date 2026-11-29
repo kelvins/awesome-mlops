@@ -520,6 +520,10 @@ Where to discover new tools and discuss about existing ones.
 * [MLOps Now](https://mlopsnow.com)
 * [System Designer - ML Systems](https://systemdesigner.net/ml-systems)
 
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework for ontology-guided extraction, source attribution, citation-aware answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; local MCP install: `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
+
 # Contributing
 
 All contributions are welcome! Please take a look at the [contribution guidelines](https://github.com/kelvins/awesome-mlops/blob/main/CONTRIBUTING.md) first.
