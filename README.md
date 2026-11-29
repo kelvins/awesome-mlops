@@ -113,6 +113,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for performing data management.*
 
+* [argus-curator](https://github.com/smk762/argus-curator) - Image dataset curation with quality scoring, near-duplicate removal, and a recorded reason for each exclusion.
 * [Arrikto](https://www.arrikto.com/) - Dead simple, ultra fast storage for the hybrid Kubernetes world.
 * [AutoLineage](https://github.com/kishanraj41/autolineage) - Data lineage for pandas, scikit-learn, and PySpark pipelines, with anomaly detection and root-cause analysis.
 * [BlazingSQL](https://github.com/BlazingDB/blazingsql) - A lightweight, GPU accelerated, SQL engine for Python. Built on RAPIDS cuDF.
