@@ -512,6 +512,7 @@ Where to discover new tools and discuss about existing ones.
 
 * [Agentic Engineering Jobs](https://agentic-engineering-jobs.com)
 * [A guide to MLOps](https://mlops.swiss-ai-center.ch/)
+* [Data Annotation Tools](https://dataannotationtools.com/) - Comparison of 28 data annotation and labeling tools by data type, with a source for every fact.
 * [Feature Stores for ML](http://featurestore.org/)
 * [Made with ML](https://github.com/GokuMohandas/Made-With-ML)
 * [ML-Ops](https://ml-ops.org/)
