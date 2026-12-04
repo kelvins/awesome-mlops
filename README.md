@@ -300,6 +300,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for serving models in production.*
 
+* [Apidly](https://apidly.com) - Deploy open models as serverless inference endpoints that scale to zero (on enabled accounts), billed by the second.
 * [Banana](https://banana.dev) - Host your ML inference code on serverless GPUs and integrate it into your app with one line of code.
 * [Beam](https://beam.cloud) - Develop on serverless GPUs, deploy highly performant APIs, and rapidly prototype ML models.
 * [BentoML](https://github.com/bentoml/BentoML) - Open-source platform for high-performance ML model serving.
