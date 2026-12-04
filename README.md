@@ -226,7 +226,6 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [aiWARE](https://www.veritone.com/aiware/aiware-os/) - aiWARE helps MLOps teams evaluate, deploy, integrate, scale & monitor ML models.
 * [Algorithmia](https://algorithmia.com/) - Securely govern your machine learning operations with a healthy ML lifecycle.
 * [Allegro AI](https://allegro.ai/) - Transform ML/DL research into products. Faster.
-* [Apidly Cloud](https://apidly.com/) - Managed GPU servers and serverless endpoints for training and serving models, billed by the second.
 * [Bodywork](https://bodywork.readthedocs.io/en/latest/) - Deploys machine learning projects developed in Python, to Kubernetes.
 * [CNVRG](https://cnvrg.io/) - An end-to-end machine learning platform to build and deploy AI models at scale.
 * [DAGsHub](https://dagshub.com/) - A platform built on open source tools for data, model and pipeline management.
@@ -301,6 +300,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for serving models in production.*
 
+* [Apidly](https://apidly.com) - Deploy open models as serverless inference endpoints that scale to zero (on enabled accounts), billed by the second.
 * [Banana](https://banana.dev) - Host your ML inference code on serverless GPUs and integrate it into your app with one line of code.
 * [Beam](https://beam.cloud) - Develop on serverless GPUs, deploy highly performant APIs, and rapidly prototype ML models.
 * [BentoML](https://github.com/bentoml/BentoML) - Open-source platform for high-performance ML model serving.
