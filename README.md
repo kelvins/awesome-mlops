@@ -86,6 +86,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Magda](https://github.com/magda-io/magda) - A federated, open-source data catalog for all your big data and small data.
 * [Metacat](https://github.com/Netflix/metacat) - Unified metadata exploration API service for Hive, RDS, Teradata, Redshift, S3 and Cassandra.
 * [OpenMetadata](https://open-metadata.org/) - A Single place to discover, collaborate and get your data right.
+* [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ## Data Enrichment
 
