@@ -93,6 +93,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 * [Snorkel](https://github.com/snorkel-team/snorkel) - A system for quickly generating training data with weak supervision.
 * [Upgini](https://github.com/upgini/upgini) - Enriches training datasets with features from public and community shared data sources.
+* [Wikidata Entity Knowledge Graph MCP](https://github.com/theluckystrike/wikidata-entity-knowledge-graph-mcp) - Open-source zero-key MCP server for entity lookup, structured claims, and knowledge graph enrichment from Wikidata ([hosted](https://mcpstamp.com/free-servers/wikidata-entity-knowledge-graph-mcp/)).
 
 ## Data Exploration
 
