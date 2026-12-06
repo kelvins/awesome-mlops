@@ -152,6 +152,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) - Profiles tables, generates data quality tests, and monitors freshness, volume, and schema.
 * [Great Expectations](https://greatexpectations.io) - A Python data validation framework that allows to test your data against datasets.
 * [JSON Schema](https://json-schema.org/) - A vocabulary that allows you to annotate and validate JSON documents.
+* [leakage-audit](https://github.com/cdtalley/leakage-audit) - A Python library and CLI that detects target leakage, temporal leakage, and post-outcome features in tabular ML datasets.
 * [TFDV](https://github.com/tensorflow/data-validation) - An library for exploring and validating machine learning data.
 
 ## Data Visualization
