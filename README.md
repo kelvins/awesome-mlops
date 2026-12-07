@@ -270,6 +270,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for performing model interpretability/explainability.*
 
+* [Agent Attribution Radar](https://github.com/xgbtxy/agent-attribution-radar) - Zero-dependency Node.js 20 ESM 5-class AI agent behavioral attribution, exact linear SHAP forensics, and prefix-level rogue early-warning MCP server.
 * [Alibi](https://github.com/SeldonIO/alibi) - Open-source Python library enabling ML model inspection and interpretation.
 * [Captum](https://github.com/pytorch/captum) - Model interpretability and understanding library for PyTorch.
 * [ELI5](https://github.com/eli5-org/eli5) - Python package which helps to debug machine learning classifiers and explain their predictions.
