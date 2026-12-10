@@ -385,6 +385,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Evidently](https://github.com/evidentlyai/evidently) - Interactive reports to analyze ML models during validation or production monitoring.
 * [Fiddler](https://www.fiddler.ai/) - Monitor, explain, and analyze your AI in production.
 * [Future AGI](https://github.com/future-agi/future-agi) - Open-source platform to evaluate, trace, and guard AI agents.
+* [LogBrew](https://logbrew.co) - Application monitoring, error tracking, logs, traces, and metrics for ML services and AI agents with a generous free tier, Python SDKs, and an MCP server.
 * [Manifest](https://github.com/mnfst/manifest) - Open-source real-time cost observability for AI agents.
 * [Manifold](https://github.com/uber/manifold) - A model-agnostic visual debugging tool for machine learning.
 * [NannyML](https://github.com/NannyML/nannyml) - Algorithm capable of fully capturing the impact of data drift on performance.
