@@ -402,6 +402,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools and frameworks to create workflows or pipelines in the machine learning context.*
 
+* [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source control plane for AI agents: teams talk to agents in Slack, Teams, Telegram, Discord or email, the agent runtimes run on your own Kubernetes cluster, and every conversation, tool call, log and cost is recorded.
 * [Argo](https://github.com/argoproj/argo) - Open source container-native workflow engine for orchestrating parallel jobs on Kubernetes.
 * [Automate Studio](https://www.veritone.com/applications/automate-studio/) - Rapidly build & deploy AI-powered workflows.
 * [Cordum](https://github.com/cordum-io/cordum) - Governance-first control plane for AI agents and external workers.
@@ -523,3 +524,4 @@ Where to discover new tools and discuss about existing ones.
 # Contributing
 
 All contributions are welcome! Please take a look at the [contribution guidelines](https://github.com/kelvins/awesome-mlops/blob/main/CONTRIBUTING.md) first.
+
