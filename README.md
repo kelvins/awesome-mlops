@@ -295,6 +295,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Neptune AI](https://neptune.ai/) - The most lightweight experiment management tool that fits any workflow.
 * [Sacred](https://github.com/IDSIA/sacred) - A tool to help you configure, organize, log and reproduce experiments.
 * [Weights and Biases](https://github.com/wandb/client) - A tool for visualizing and tracking your machine learning experiments.
+* [ztxexp](https://github.com/ztxtech/ztxexp) - Run Python parameter sweeps, skip completed configurations and compare local metrics in pandas.
 
 ## Model Serving
 
