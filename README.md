@@ -490,6 +490,7 @@ Where to discover new tools and discuss about existing ones.
 * [Awesome Python](https://github.com/vinta/awesome-python)
 * [Awesome RAG Production](https://github.com/Yigtwxx/Awesome-RAG-Production)
 * [Deep Learning in Production](https://github.com/ahkarami/Deep-Learning-in-Production)
+* [Lattice](https://lattice.kunjshah.in) - A curated, stack-ordered index of 112 AI infrastructure tools, each with when to use it and when to skip it.
 
 ## Podcasts
 
