@@ -137,6 +137,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 * [Airflow](https://airflow.apache.org/) - Platform to programmatically author, schedule, and monitor workflows.
 * [Azkaban](https://github.com/azkaban/azkaban) - Batch workflow job scheduler created at LinkedIn to run Hadoop jobs.
+* [CocoIndex](https://github.com/cocoindex-io/cocoindex) - Incremental data transformation framework that keeps vector indexes and knowledge graphs in sync with their sources.
 * [Dagster](https://github.com/dagster-io/dagster) - A data orchestrator for machine learning, analytics, and ETL.
 * [DataFlow](https://github.com/OpenDCAI/DataFlow) - LLM-ready data preparation system for turning raw data into SFT, QA, and RAG-ready datasets.
 * [Hadoop](https://hadoop.apache.org/) - Framework that allows for the distributed processing of large data sets across clusters.
