@@ -411,6 +411,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Flyte](https://flyte.org/) - Easy to create concurrent, scalable, and maintainable workflows for machine learning.
 * [Hamilton](https://github.com/dagworks-inc/hamilton) - A scalable general purpose micro-framework for defining dataflows.
 * [Heym](https://github.com/heymrun/heym) - Self-hosted agent workflow runtime with approvals, retries, traces, and evaluations.
+* [Horus Runtime](https://github.com/temple-compute/horus-runtime) - Workflow engine that runs YAML or Python pipelines on a laptop or a Slurm cluster and skips completed tasks on re-run.
 * [Kale](https://github.com/kubeflow-kale/kale) - Aims at simplifying the Data Science experience of deploying Kubeflow Pipelines workflows.
 * [Kedro](https://github.com/quantumblacklabs/kedro) - Library that implements software engineering best-practice for data and ML pipelines.
 * [Luigi](https://github.com/spotify/luigi) - Python module that helps you build complex pipelines of batch jobs.
