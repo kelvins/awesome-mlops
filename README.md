@@ -358,6 +358,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Ray](https://github.com/ray-project/ray) - Fast and simple framework for building and running distributed applications.
 * [Singa](http://singa.apache.org/en/index.html) - Apache top level project, focusing on distributed training of DL and ML models.
 * [Tpot](https://github.com/EpistasisLab/tpot) - Automated ML tool that optimizes machine learning pipelines using genetic programming.
+* [WarpFabric](https://github.com/Rahulchaube1/warpfabric) - Zero-copy Rust tensor fabric, tiered RAM/NVMe KV-cache, GIL-free DataLoader, and pre-flight Zero-OOM GPU memory planner for PyTorch, vLLM, and SGLang.
 
 ## Simplification Tools
 
