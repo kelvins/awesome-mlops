@@ -91,6 +91,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools and libraries for data enrichment.*
 
+* [SearchApi](https://www.searchapi.io) - Web search API returning Google, Bing, YouTube and Amazon results as structured JSON for enriching ML datasets.
 * [Snorkel](https://github.com/snorkel-team/snorkel) - A system for quickly generating training data with weak supervision.
 * [Upgini](https://github.com/upgini/upgini) - Enriches training datasets with features from public and community shared data sources.
 
