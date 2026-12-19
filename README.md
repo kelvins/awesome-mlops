@@ -152,6 +152,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) - Profiles tables, generates data quality tests, and monitors freshness, volume, and schema.
 * [Great Expectations](https://greatexpectations.io) - A Python data validation framework that allows to test your data against datasets.
 * [JSON Schema](https://json-schema.org/) - A vocabulary that allows you to annotate and validate JSON documents.
+* [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python 3.10+ CLI and zero-egress stdio MCP server for exact-decimal .NET vs SQL Server rounding tie-outs, multiset duplicate-row reconciliation, and SHA-256/Ed25519 release manifest verification.
 * [TFDV](https://github.com/tensorflow/data-validation) - An library for exploring and validating machine learning data.
 
 ## Data Visualization
