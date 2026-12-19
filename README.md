@@ -513,6 +513,7 @@ Where to discover new tools and discuss about existing ones.
 * [Agentic Engineering Jobs](https://agentic-engineering-jobs.com)
 * [A guide to MLOps](https://mlops.swiss-ai-center.ch/)
 * [Feature Stores for ML](http://featurestore.org/)
+* [IT Playbook - MLOps Deep Dive](https://itplaybook.org/courses/mlops-deep-dive/index.html)
 * [Made with ML](https://github.com/GokuMohandas/Made-With-ML)
 * [ML-Ops](https://ml-ops.org/)
 * [MLOps Community](https://mlops.community/)
