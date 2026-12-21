@@ -337,6 +337,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Starwhale](https://github.com/star-whale/starwhale) - An MLOps/LLMOps platform for model building, evaluation, and fine-tuning.
 * [Trubrics](https://github.com/trubrics/trubrics-sdk) - Validate machine learning with data science and domain expert feedback.
 * [Veritensor](https://github.com/arsbr/Veritensor) - Scans models for malware, datasets for poisoning, and generates cryptographic provenance manifests.
+* [WeightLock Go](https://github.com/redpeak-software/weightlock-go) - Zero-dependency Go static security, weight-integrity, and AI-SBOM scanner for PyTorch pickle, Safetensors, and GGUF models.
   
 ## Optimization Tools
 
