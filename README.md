@@ -298,6 +298,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for serving models in production.*
 
+* [argus-iris](https://github.com/smk762/argus-iris) - VRAM-aware GPU lease broker for homelabs and mixed NVIDIA GPU fleets with priorities, schedules, keepalive, and NVML-verified idle-kill.
 * [Banana](https://banana.dev) - Host your ML inference code on serverless GPUs and integrate it into your app with one line of code.
 * [Beam](https://beam.cloud) - Develop on serverless GPUs, deploy highly performant APIs, and rapidly prototype ML models.
 * [BentoML](https://github.com/bentoml/BentoML) - Open-source platform for high-performance ML model serving.
