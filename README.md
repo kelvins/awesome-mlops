@@ -141,6 +141,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [DataFlow](https://github.com/OpenDCAI/DataFlow) - LLM-ready data preparation system for turning raw data into SFT, QA, and RAG-ready datasets.
 * [Hadoop](https://hadoop.apache.org/) - Framework that allows for the distributed processing of large data sets across clusters.
 * [OpenRefine](https://github.com/OpenRefine/OpenRefine) - Power tool for working with messy data and improving it.
+* [regllm](https://github.com/esploro-group/regllm) - Turns regulation text into cited fine-tuning and test data for major fine-tuning services, with a deterministic grader.
 * [Spark](https://spark.apache.org/) - Unified analytics engine for large-scale data processing.
 
 ## Data Validation
