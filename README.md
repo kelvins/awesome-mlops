@@ -334,6 +334,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 * [AIsbom](https://github.com/Lab700xOrg/aisbom) - Open source CLI to detect Pickle malware and license risks in PyTorch models.
 * [Deepchecks](https://github.com/deepchecks/deepchecks) - Open-source package for validating ML models & data, with various checks and suites.
+* [Evalkeeper](https://github.com/seanhudson/evalkeeper) - TypeScript eval harness that compares models on a person-confirmed answer key, with a weekly drift check.
 * [Starwhale](https://github.com/star-whale/starwhale) - An MLOps/LLMOps platform for model building, evaluation, and fine-tuning.
 * [Trubrics](https://github.com/trubrics/trubrics-sdk) - Validate machine learning with data science and domain expert feedback.
 * [Veritensor](https://github.com/arsbr/Veritensor) - Scans models for malware, datasets for poisoning, and generates cryptographic provenance manifests.
