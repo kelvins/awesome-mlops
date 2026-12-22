@@ -291,6 +291,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Losswise](https://losswise.com) - Makes it easy to track the progress of a machine learning project.
 * [MLflow](https://mlflow.org/) - Open source platform for the machine learning lifecycle.
 * [ModelDB](https://github.com/VertaAI/modeldb/) - Open source ML model versioning, metadata, and experiment management.
+* [ResearchForge](https://github.com/forger-labs-hq/researchforge) - Experiment loop that tests every change against a frozen baseline and logs rejected runs.
 * [Sacred](https://github.com/IDSIA/sacred) - A tool to help you configure, organize, log and reproduce experiments.
 * [Weights and Biases](https://github.com/wandb/client) - A tool for visualizing and tracking your machine learning experiments.
 
