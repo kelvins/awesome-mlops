@@ -236,6 +236,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [envd](https://github.com/tensorchord/envd) - Machine learning development environment for data science and AI/ML engineering teams.
 * [FedML](https://fedml.ai/) - Simplifies the workflow of federated learning anywhere at any scale.
 * [Gradient](https://gradient.paperspace.com/) - Multicloud CI/CD and MLOps platform for machine learning teams.
+* [Gridline](https://gridlinegpu.com/) - Turns the work you do most into a small model you own that continuously improves, with full weights exported as safetensors.
 * [H2O](https://www.h2o.ai/) - Open source leader in AI with a mission to democratize AI for everyone.
 * [Hopsworks](https://www.hopsworks.ai/) - Open-source platform for developing and operating machine learning models at scale.
 * [Iguazio](https://www.iguazio.com/) - Data science platform that automates MLOps with end-to-end machine learning pipelines.
