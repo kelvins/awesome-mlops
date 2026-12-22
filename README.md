@@ -298,6 +298,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for serving models in production.*
 
+* [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway in Go and React with OpenAI and Anthropic compatibility, cross-protocol conversion, upstream key-pool failover, rate limits, and prepaid usage billing.
 * [Banana](https://banana.dev) - Host your ML inference code on serverless GPUs and integrate it into your app with one line of code.
 * [Beam](https://beam.cloud) - Develop on serverless GPUs, deploy highly performant APIs, and rapidly prototype ML models.
 * [BentoML](https://github.com/bentoml/BentoML) - Open-source platform for high-performance ML model serving.
