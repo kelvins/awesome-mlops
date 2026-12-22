@@ -130,6 +130,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Potato](https://github.com/davidjurgens/potato) - Portable annotation tool for creating labeled datasets.
 * [Qdrant](https://github.com/qdrant/qdrant) - An open source vector similarity search engine with extended filtering support.
 * [Quilt](https://github.com/quiltdata/quilt) - A self-organizing data hub with S3 support.
+* [Relational Identity Structure](https://github.com/antofallea/relational-identity-structure) - Graph-based entity resolution and deduplication prototype using weighted relational hash signatures with reproducible benchmarks.
 
 ## Data Processing
 
