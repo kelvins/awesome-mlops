@@ -510,6 +510,7 @@ Where to discover new tools and discuss about existing ones.
 ## Websites
 
 * [A guide to MLOps](https://mlops.swiss-ai-center.ch/)
+* [CloudGPUCalc](https://cloudgpucalc.com/) - Free client-side cloud GPU hourly price comparison and LLM VRAM, inference, and fine-tuning cost calculator.
 * [Feature Stores for ML](http://featurestore.org/)
 * [Made with ML](https://github.com/GokuMohandas/Made-With-ML)
 * [ML-Ops](https://ml-ops.org/)
