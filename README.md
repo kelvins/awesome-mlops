@@ -150,6 +150,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Cerberus](https://github.com/pyeve/cerberus) - Lightweight, extensible data validation library for Python.
 * [Cleanlab](https://github.com/cleanlab/cleanlab) - Python library for data-centric AI and machine learning with messy, real-world data and labels.
 * [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) - Profiles tables, generates data quality tests, and monitors freshness, volume, and schema.
+* [eye-verify-citations](https://github.com/lewis-hue/eye-verify-citations) - Zero-dependency Python CLI and library for validating BibTeX and Markdown DOI citations, retractions, and metadata against Crossref and OpenAlex.
 * [Great Expectations](https://greatexpectations.io) - A Python data validation framework that allows to test your data against datasets.
 * [JSON Schema](https://json-schema.org/) - A vocabulary that allows you to annotate and validate JSON documents.
 * [TFDV](https://github.com/tensorflow/data-validation) - An library for exploring and validating machine learning data.
