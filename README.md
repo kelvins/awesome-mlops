@@ -123,6 +123,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Git LFS](https://git-lfs.github.com) - An open source Git extension for versioning large files.
 * [Hub](https://github.com/activeloopai/Hub) - A dataset format for creating, storing, and collaborating on AI datasets of any size.
 * [Intake](https://github.com/intake/intake) - A lightweight set of tools for loading and sharing data in data science projects.
+* [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) - Free browser calculator for percent agreement, Cohen's kappa, Fleiss' kappa and Krippendorff's alpha on annotated data.
 * [lakeFS](https://github.com/treeverse/lakeFS) - Repeatable, atomic and versioned data lake on top of object storage.
 * [Marquez](https://github.com/MarquezProject/marquez) - Collect, aggregate, and visualize a data ecosystem's metadata.
 * [Milvus](https://github.com/milvus-io/milvus/) - An open source embedding vector similarity search engine powered by Faiss, NMSLIB and Annoy.
