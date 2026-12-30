@@ -252,6 +252,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Polyaxon](https://www.github.com/polyaxon/polyaxon/) - A platform for reproducible and scalable machine learning and deep learning on kubernetes.
 * [Sagemaker](https://aws.amazon.com/sagemaker/) - Fully managed service that provides the ability to build, train, and deploy ML models quickly.
 * [SAS Viya](https://www.sas.com/en_us/software/viya.html) - Cloud native AI, analytic and data management platform that supports the analytics life cycle.
+* [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc, "Pushing the AI frontier", with free S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1 models, tools, reasoning, [Seb AI Studio](https://sebaioffical.lovable.app/webstudio) and [API](https://sebaioffical.lovable.app/api/sebaiapi). No sign-up needed.
 * [Sematic](https://sematic.dev) - An open-source end-to-end pipelining tool to go from laptop prototype to cloud in no time.
 * [SigOpt](https://sigopt.com/) - A platform that makes it easy to track runs, visualize training, and scale hyperparameter tuning.
 * [TrueFoundry](https://www.truefoundry.com) - A Cloud-native MLOps Platform over Kubernetes to simplify training and serving of ML Models.
