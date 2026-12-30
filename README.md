@@ -510,6 +510,7 @@ Where to discover new tools and discuss about existing ones.
 ## Websites
 
 * [A guide to MLOps](https://mlops.swiss-ai-center.ch/)
+* [FastGPU](https://fastgpu.co/price-index) - Live cloud GPU price index, VRAM matcher, and fine-tuning and vLLM cost calculators across 69 GPU clouds.
 * [Feature Stores for ML](http://featurestore.org/)
 * [Made with ML](https://github.com/GokuMohandas/Made-With-ML)
 * [ML-Ops](https://ml-ops.org/)
