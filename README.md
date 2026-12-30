@@ -165,7 +165,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [Grafana](https://grafana.com/grafana/) -  Multi-platform open source analytics and interactive visualization web application.
 * [Lux](https://github.com/lux-org/lux) - Fast and easy data exploration by automating the visualization and data analysis process.
 * [Metabase](https://www.metabase.com/) - The simplest, fastest way to get business intelligence and analytics to everyone.
-* [MijaScope](https://github.com/XJOC/mijhar) - Self-hosted SQL question and dashboard tool for MySQL, MariaDB, PostgreSQL and SQLite.
+* [MijaScope](https://github.com/XJOC/mijhar) - Turn your database into dashboards your whole team can read. Open source, and light enough for a 1 GB server.
 * [Redash](https://redash.io/) - Connect to any data source, easily visualize, dashboard and share your data.
 * [SolidUI](https://github.com/CloudOrc/SolidUI) - AI-generated visualization prototyping and editing platform, support 2D and 3D models.
 * [Superset](https://superset.incubator.apache.org/) - Modern, enterprise-ready business intelligence web application.
