@@ -332,6 +332,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for testing and validating models.*
 
+* [abstainkit](https://github.com/freeknowledge2/abstainkit) - A NumPy-only Python library for classifier calibration, confidence-based abstention, and Mahalanobis-based out-of-distribution detection.
 * [AIsbom](https://github.com/Lab700xOrg/aisbom) - Open source CLI to detect Pickle malware and license risks in PyTorch models.
 * [Deepchecks](https://github.com/deepchecks/deepchecks) - Open-source package for validating ML models & data, with various checks and suites.
 * [Starwhale](https://github.com/star-whale/starwhale) - An MLOps/LLMOps platform for model building, evaluation, and fine-tuning.
