@@ -298,6 +298,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
 *Tools for serving models in production.*
 
+* [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway in one Go binary, with an OpenAI- and Anthropic-compatible endpoint, failover between provider accounts, and per-key budgets.
 * [Banana](https://banana.dev) - Host your ML inference code on serverless GPUs and integrate it into your app with one line of code.
 * [Beam](https://beam.cloud) - Develop on serverless GPUs, deploy highly performant APIs, and rapidly prototype ML models.
 * [BentoML](https://github.com/bentoml/BentoML) - Open-source platform for high-performance ML model serving.
