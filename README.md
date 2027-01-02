@@ -226,6 +226,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [aiWARE](https://www.veritone.com/aiware/aiware-os/) - aiWARE helps MLOps teams evaluate, deploy, integrate, scale & monitor ML models.
 * [Algorithmia](https://algorithmia.com/) - Securely govern your machine learning operations with a healthy ML lifecycle.
 * [Allegro AI](https://allegro.ai/) - Transform ML/DL research into products. Faster.
+* [Basegrad](https://basegrad.com/) - Turns the work you do most into a small model you own that continuously improves, with full weights exported as safetensors. Formerly Gridline.
 * [Bodywork](https://bodywork.readthedocs.io/en/latest/) - Deploys machine learning projects developed in Python, to Kubernetes.
 * [CNVRG](https://cnvrg.io/) - An end-to-end machine learning platform to build and deploy AI models at scale.
 * [DAGsHub](https://dagshub.com/) - A platform built on open source tools for data, model and pipeline management.
@@ -236,7 +237,6 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 * [envd](https://github.com/tensorchord/envd) - Machine learning development environment for data science and AI/ML engineering teams.
 * [FedML](https://fedml.ai/) - Simplifies the workflow of federated learning anywhere at any scale.
 * [Gradient](https://gradient.paperspace.com/) - Multicloud CI/CD and MLOps platform for machine learning teams.
-* [Gridline](https://gridlinegpu.com/) - Turns the work you do most into a small model you own that continuously improves, with full weights exported as safetensors.
 * [H2O](https://www.h2o.ai/) - Open source leader in AI with a mission to democratize AI for everyone.
 * [Hopsworks](https://www.hopsworks.ai/) - Open-source platform for developing and operating machine learning models at scale.
 * [Iguazio](https://www.iguazio.com/) - Data science platform that automates MLOps with end-to-end machine learning pipelines.
