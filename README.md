@@ -92,6 +92,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 *Tools and libraries for data enrichment.*
 
 * [Snorkel](https://github.com/snorkel-team/snorkel) - A system for quickly generating training data with weak supervision.
+* [Sumlator](https://github.com/sumlator/n8n-nodes-sumlator) - Free zero-auth web technographics, DNS/TLS security posture, and bulk domain enrichment toolkit (n8n community node, REST API, MCP server, and CC BY 4.0 datasets at sumlator.com).
 * [Upgini](https://github.com/upgini/upgini) - Enriches training datasets with features from public and community shared data sources.
 
 ## Data Exploration
