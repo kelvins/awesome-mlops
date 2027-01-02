@@ -484,6 +484,7 @@ Where to discover new tools and discuss about existing ones.
 * [Awesome Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
 * [Awesome Game Datasets](https://github.com/leomaurodesenv/game-datasets) (includes AI content)
 * [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
+* [Awesome MLOps Resources](https://github.com/Ralpberry-Labs/awesome-mlops-resources)
 * [Awesome MLOps](https://github.com/visenger/awesome-mlops)
 * [Awesome Production Machine Learning](https://github.com/EthicalML/awesome-production-machine-learning)
 * [Awesome Python](https://github.com/vinta/awesome-python)
